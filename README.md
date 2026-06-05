@@ -29,7 +29,16 @@ BiztelAI OpsPipeline is a full-stack web application prototype designed to digit
 
 ---
 
-## 🚀 Getting Started
+## � Documentation
+
+| Document | Purpose |
+|----------|---------|
+| [README.md](README.md) | Project overview and setup guide |
+| [AI_WORKFLOW.md](AI_WORKFLOW.md) | AI integration architecture and workflow documentation |
+
+---
+
+## �🚀 Getting Started
 
 ### Prerequisites
 - Node.js 16+ and npm
